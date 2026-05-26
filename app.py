@@ -1,10 +1,14 @@
 import streamlit as st
+from seo import setup_seo
 
 st.set_page_config(
-    page_title="NLP Course Hub",
+    page_title="NLP Course Hub - Learn Natural Language Processing",
     page_icon="📖",
     layout="wide"
 )
+
+# Initialize SEO for the application
+setup_seo()
 
 # Define pages and structure them into sections
 pages = {
